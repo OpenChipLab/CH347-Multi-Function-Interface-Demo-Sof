@@ -1,10 +1,14 @@
 # CH347 多功能接口演示软件
 
-基于 CH347 高速 USB 转接芯片的 Windows 桌面演示工具，使用 Dear ImGui、ImPlot 与 SDL3 构建。仓库包含完整源码、构建脚本所需依赖以及运行 OpenOCD、XVCD 和 TFT 演示所需的资源文件。
+在一个 Windows 窗口里试用 CH347：**读 I²C 温湿度、驱动 SPI LCD，或连接 MCU/FPGA 调试与下载工具**。这是演示程序，不需要为了试用先装 Visual Studio。
 
-详细介绍可参考：
+**[下载 Windows 演示包](https://github.com/OpenChipLab/CH347-Multi-Function-Interface-Demo-Sof/releases/tag/v1.0)** · [详细教程](https://blog.csdn.net/qq_43010294/article/details/158005191) · [从源码构建](#构建)
 
-> [https://blog.csdn.net/qq_43010294/article/details/158005191](https://blog.csdn.net/qq_43010294/article/details/158005191)
+## 第一次使用
+
+1. 安装与 CH347 设备匹配的 WCH 驱动，确认系统能识别设备。
+2. 完整解压发行包，从解压目录启动 EXE。不要单独把 EXE 移走，程序会从相对路径读取资源、配置和工具。
+3. 优先选一个简单场景，例如连接 SHT2x/SHT3x 并观察实时读数。JTAG/SWD 和 SPI LCD 的接线各不相同，按教程对应功能接线。
 
 ## 功能
 
@@ -73,3 +77,6 @@ x86\Release\CH347多功能接口演示.exe
 ## 许可证
 
 本项目代码遵循根目录 [LICENSE](LICENSE) 中的 MIT 许可证；第三方组件继续遵循各自许可证。
+
+
+[更多 OpenChipLab 工具](https://github.com/OpenChipLab)
